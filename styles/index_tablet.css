@@ -1,0 +1,134 @@
+@media (max-width: 992px) {
+  header {
+    padding: 40px 40px 100px 40px;
+    overflow: hidden;
+    width: 100%;
+  }
+
+  .circle {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 949px;
+    height: 949px;
+    background-image: url("../assets/shared/desktop/bg-pattern-circle.svg");
+    background-position: center;
+    background-size: cover;
+    /* background-color: black; */
+    img {
+      display: none;
+    }
+  }
+
+  .header-content {
+    flex-direction: column-reverse;
+    align-items: center;
+    padding-right: 0 !important;
+  }
+
+  .header-content-right {
+    margin-left: 55px;
+  }
+
+  .header-content-left {
+    h1 {
+      text-align: center;
+      width: 550px;
+      font-size: 48px;
+      font-weight: 400;
+    }
+
+    br {
+      display: none;
+    }
+
+    .search {
+      justify-self: center;
+    }
+
+    p {
+      text-align: center;
+    }
+  }
+
+  .partners-section {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+    padding-left: 24px;
+    padding-right: 24px;
+    position: relative;
+  }
+
+  .circle_2 {
+    position: absolute;
+    top: -20% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%);
+  }
+
+  .partners-logos {
+    margin-bottom: 64px;
+  }
+
+  .partners-info {
+    p {
+      color: #b8bcc0;
+    }
+  }
+
+  .main-section {
+    padding-left: 39px;
+    padding-right: 39px;
+  }
+
+  .implement {
+    text-align: center;
+    flex-direction: column;
+  }
+
+  .main-section {
+    padding-top: 100px;
+  }
+
+  .imp-left {
+    margin-left: 50px;
+  }
+  .imp-right {
+    width: 573px;
+    p {
+      max-width: 573px !important;
+    }
+  }
+
+  .main-circle {
+    display: none;
+  }
+
+  .ui-ux {
+    flex-direction: column-reverse;
+    gap: 48px;
+    text-align: center;
+  }
+
+  .ui-ux-left {
+    p {
+      min-width: 573px;
+    }
+  }
+
+  .cards-section {
+    padding-left: 40px;
+    padding-right: 40px;
+    justify-content: space-between;
+
+    .card {
+      width: 223px;
+    }
+  }
+
+  .ReadyToStart {
+    flex-direction: column;
+    gap: 40px;
+  }
+}

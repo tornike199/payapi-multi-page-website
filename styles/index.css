@@ -11,22 +11,6 @@ header {
     z-index: -1;
   }
 
-  .nav-div {
-    display: flex;
-    align-items: center;
-    gap: 64px;
-
-    ul {
-      display: flex;
-      list-style: none;
-      gap: 40px;
-    }
-
-    .nav-btn {
-      margin-left: auto;
-    }
-  }
-
   .header-content {
     min-height: 200px;
     /* background-color: red; */
@@ -72,9 +56,26 @@ header {
   }
 }
 
+.nav-div {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+
+  ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+  }
+
+  .nav-btn {
+    margin-left: auto;
+  }
+}
+
 main {
   position: relative;
   overflow: hidden;
+  padding-bottom: 96px;
 }
 
 .partners-section {
@@ -188,4 +189,64 @@ main {
   z-index: -1;
   top: 915px;
   right: -390px;
+}
+
+.cards-section {
+  min-height: 200px;
+  /* background-color: cadetblue; */
+  padding: 0 165px 96px 165px;
+  display: flex;
+  justify-content: space-around;
+
+  .card {
+    min-height: 50px;
+    width: 350px;
+    /* background-color: yellowgreen; */
+    text-align: center;
+
+    h3 {
+      margin: 32px 0 16px 0;
+    }
+  }
+}
+
+.ReadyToStart {
+  padding: 0 165px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+
+  .search {
+    width: 445px;
+    background-color: var(--white);
+    display: flex;
+    justify-content: space-between;
+    padding-left: 27px;
+    border-radius: 24px;
+
+    input {
+      border: none;
+      outline: none;
+    }
+  }
+}
+
+footer {
+  padding: 31px 165px;
+  background-color: var(--black);
+}
+
+.nav-icons {
+  display: flex;
+  gap: 24px;
+  margin-left: auto;
+  align-items: center;
+
+  svg {
+    fill: #fff;
+  }
+
+  svg:hover {
+    fill: var(--pinkActive);
+  }
 }
